@@ -1,0 +1,45 @@
+.trasition {
+    background-color: black;
+    color:pink;
+    width:150px;
+    height: 150px;
+    text-align: center;
+    line-height: 150px;
+}
+
+.parent {
+    margin-top: 30px;
+    background-color: aqua;
+}
+
+.parent:hover .child {
+    margin-left:300px;
+}
+
+.child {
+    width: 30px;
+    height:30px;
+    background-color: brown;
+    border: 5px solid black;
+    margin-bottom: 30px;
+    transition: 3s;
+}
+
+.child:nth-of-type(1) {
+    transition-timing-function: ease-in;
+}
+
+
+.child:nth-of-type(2) {
+    transition-timing-function: ease-out;
+}
+
+
+.child:nth-of-type(3) {
+    transition-timing-function: ease-in-out;
+}
+
+
+.child:nth-of-type(4) {
+    transition-timing-function: step-end;
+}
